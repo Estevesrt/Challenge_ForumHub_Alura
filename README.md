@@ -1,5 +1,6 @@
 # ForumHub (Spring Boot)
 
+Challenge da Alura
 API REST de tópicos com CRUD, MySQL, JPA, Flyway, validação e autenticação JWT.
 
 ## Requisitos
